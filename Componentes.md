@@ -1,10 +1,18 @@
 # Integrantes do Grupo
 
-Nome: Cristian da Silva Anterio
-Período: 5º
+**Nome**: Cristian da Silva Anterio
 
-Nome: Danilo de Oliveira
-Período: 5º
+**Período**: 5º
 
-Disciplina: Banco de Dados 2
-Professor: Moisés Omena
+***
+
+**Nome**: Danilo de Oliveira
+
+**Período**: 5º
+
+***
+
+
+**Disciplina**: Banco de Dados 2
+
+**Professor**: Moisés Omena</p>
